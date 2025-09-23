@@ -1,26 +1,25 @@
-# security-onion-siem-ml-detection
+# Enhancing Cybersecurity with SIEM & Machine Learning in Security Onion
 
-Code split from a single project file into clean modules:
+This repository contains my MSc thesis project, which focuses on improving network threat detection by combining **Security Onion (SIEM platform)** with **Machine Learning models (RandomForest & XGBoost)**.  
 
-- `src/train_model.py` — data prep, training (RandomForest & XGBoost), evaluation, save artifacts
-- `src/serve_flask.py` — Flask API to load saved model + predict
-- `src/pcap_realtime_processor.py` — monitors rolling PCAPs, extracts features, posts to API
-- `src/auto_response.py` — demo automated response (SSH hardening toggle)
+The project demonstrates how machine learning can be integrated into a SOC workflow to:  
+- Improve detection accuracy  
+- Reduce false positives  
+- Automate security responses  
 
-> Add your datasets next to the scripts or adjust paths in `train_model.py`.
+📄 Full thesis: `docs/Final_Thesis.pdf`  
+💻 Implementation: `src/` (training, Flask API, PCAP processing, automated response)  
 
-## Quick start
-```bash
-python -m venv .venv
-# Windows: .venv\Scripts\activate   |   macOS/Linux: source .venv/bin/activate
-pip install -r requirements.txt
+---
 
-# Train
-python src/train_model.py
+## Key Highlights
+- **SIEM Integration:** Leveraged Security Onion logs and network telemetry.  
+- **Machine Learning:** Built and evaluated RandomForest & XGBoost classifiers.  
+- **Real-time Pipeline:** Feature extraction from PCAPs, served through a Flask API.  
+- **Automation:** Demo response script for SSH hardening.  
 
-# Serve model
-python src/serve_flask.py
+---
 
-# (Optional) Process PCAPs
-python src/pcap_realtime_processor.py
-```
+## Reference
+This project was completed as part of my **MSc in Computer Networks and Security**.  
+
